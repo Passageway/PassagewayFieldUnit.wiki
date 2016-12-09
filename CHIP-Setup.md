@@ -1,0 +1,1 @@
+describe how to set the CHIP up from scratch
